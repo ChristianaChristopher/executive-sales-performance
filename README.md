@@ -43,7 +43,7 @@ The objectives of this project were to:
 3. Evaluate sales performance across regions, states, cities, and customer segments.
 4. Analyze quarterly and yearly sales trends.
 5. Assess the relationship between discounts, sales, and profitability.
-6. Identify frequently purchasing customers.
+6. Identify frequently appearing customers.
 7. Develop an interactive Executive Dashboard and provide business insights and recommendations.
 
 ## 4. Tools and Technologies
@@ -128,22 +128,23 @@ The Consumer segment contributed the highest sales and profit, while Home Office
 
 ### Quarterly Sales and Profit Trends
 
-- Q4 2017 recorded the highest sales and profit in the period analyzed.
+- Q4 2017 recorded the highest sales in the period analyzed.
+- Q4 2016 recorded the highest profit in the period analyzed.
 - Sales and profit showed a gradual upward trend from 2014 to 2017.
-- Stronger performance generally occurred in the fourth quarter.
+- Stronger sales performance generally occurred in the fourth quarter.
 - The 2018 data contains only Q1, making it an incomplete year and unsuitable for direct comparison with full-year results.
 
 ### Discount Effectiveness
 
 - **0% discount:** Highest aggregate sales of $1,087,908.47 and profit of $320,987.60.
 - **20% discount:** Sales of $764,594.37 and profit of $90,337.31.
-- **Loss-making discount levels:** Discount levels above 30% recorded negative aggregate profits.
+- **Loss-making discount levels:** Discount levels of 30% and above recorded negative aggregate profits.
 
 The findings suggest that higher discount levels did not consistently translate into stronger profitability. These are observed relationships in the dataset and do not establish that discounts alone caused the losses.
 
 ### Customer Purchase Frequency
 
-William Brown was the most frequent customer in the analysis, appearing in 37 transactions. Matt Abelman followed with 34 transactions.
+William Brown appeared in 37 dataset records, making him the most frequently appearing customer in the analysis. Matt Abelman followed with 34 records.
 
 ## 7. Business Recommendations
 
@@ -162,7 +163,7 @@ Based on the findings, the following recommendations were identified:
 
 The project repository contains:
 
-- **Excel Workbook:** The workbook containing the dataset, analysis, PivotTables, and Executive Dashboard.
+- **Excel Workbook:** The workbook containing the cleaned dataset, analysis, PivotTables, and Executive Dashboard.
 - **Dashboard Image:** A visual preview of the Executive Sales Performance Dashboard.
 - **Presentation:** The project presentation containing the analysis, findings, recommendations, and conclusion.
 - **Dataset Information:** Information about the source dataset.
