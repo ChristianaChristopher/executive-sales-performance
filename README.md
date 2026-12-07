@@ -2,174 +2,188 @@
 
 ### Turning Sales Data into Business Insights
 
-**Project Type:** Data Analytics | Business Intelligence
-**Tools:** Microsoft Excel, Power Query
-**Dataset:** Superstore Sales Dataset (Kaggle)
+**Project Type:** Data Analytics | Business Intelligence  
+**Tools:** Microsoft Excel, Power Query Editor  
+**Dataset:** Sample Superstore Dataset (Kaggle)  
 **Project Focus:** Sales Performance, Profitability, Product Analysis, Customer Analysis, Regional Analysis and Discount Effectiveness
 
 ---
 
-## Project Overview
+## 1. Project Overview
 
-Sales figures alone do not tell the full story of business performance. A business may generate high revenue while experiencing low profitability due to product costs, discounting decisions or poor performance across certain regions.
+Businesses generate thousands of sales transactions, but sales alone do not determine business success. Organizations need to understand product performance, customer purchasing patterns, regional performance, discount effectiveness, and sales trends to make informed decisions.
 
-This project explores sales data to identify what drives revenue, which products and categories contribute most to profit, where performance is strongest, and where improvements may be needed.
+This project focuses on analyzing the Sample Superstore dataset using Microsoft Excel and Power Query Editor to develop an Executive Sales Performance Dashboard.
 
-Using Microsoft Excel and Power Query, I prepared and analyzed a Superstore dataset and developed an Executive Sales Performance Dashboard to communicate findings and support data-driven business decisions.
+The analysis explores sales, profit, quantity sold, product performance, customer segments, geographical performance, quarterly trends, and the relationship between discounts and profitability.
 
-## Business Problem
+The dataset contains **9,994 records and 21 columns**.
 
-The business needs a clearer understanding of its sales performance beyond total revenue.
+## 2. Business Problem
 
-Key questions explored include:
+A business may generate high sales while experiencing low or negative profits. Without examining the factors behind its performance, management may overlook unprofitable products, ineffective discount practices, and differences in regional or customer-segment performance.
 
-* Which products generate the highest sales and profit?
-* Which products generate revenue but contribute little or negatively to profit?
-* Which categories and subcategories perform best?
-* Which regions, states and cities contribute most to sales and profitability?
-* How do sales and profit change over time?
-* How do different discount levels relate to profitability?
-* Which customers appear most frequently in the transaction records?
+This analysis addresses important business questions, including:
 
-## Project Objectives
+- Which products generate the highest sales and profits?
+- Which products generate sales but contribute little or negative profit?
+- Which categories and sub-categories perform best?
+- Which regions, states, and cities contribute most to sales and profitability?
+- Which customer segments contribute most to business performance?
+- How do sales and profit change across quarters?
+- How do different discount levels relate to profitability?
+- Which customers have the highest purchase frequency?
 
-1. Analyze overall sales, profit, quantity sold and discount performance.
-2. Identify the best-performing products, categories and subcategories.
-3. Evaluate performance across regions, states, cities and customer segments.
-4. Examine monthly, quarterly and yearly sales trends.
-5. Explore the relationship between discounts, sales and profitability.
-6. Examine customer purchase frequency.
-7. Develop an executive dashboard and provide business recommendations.
+## 3. Project Objectives
 
-## Tools and Methodology
+The objectives of this project were to:
 
-**Microsoft Excel**
+1. Analyze overall sales, profit, quantity sold, and discount performance.
+2. Identify the best-performing products, categories, and sub-categories.
+3. Evaluate sales performance across regions, states, cities, and customer segments.
+4. Analyze quarterly and yearly sales trends.
+5. Assess the relationship between discounts, sales, and profitability.
+6. Identify frequently purchasing customers.
+7. Develop an interactive Executive Dashboard and provide business insights and recommendations.
 
-* Data analysis
-* Summary calculations
-* PivotTables and reporting
-* Business performance analysis
+## 4. Tools and Technologies
 
-**Power Query**
+| Tool | Purpose |
+|---|---|
+| Microsoft Excel | Data analysis, calculations, PivotTables, and dashboard development |
+| Power Query Editor | Data preparation and transformation |
+| Excel PivotTables | Summarizing and comparing business performance |
+| Excel Dashboard | Presenting key performance indicators and business insights |
 
-* Data transformation
-* Handling missing values
-* Removing duplicate records
-* Correcting inconsistent entries
-* Improving data consistency
+## 5. Key Performance Indicators
 
-**Analytical Approach**
+The analysis produced the following overall performance figures:
 
-* Product and category performance analysis
-* Regional and customer segment comparisons
-* Quarterly sales and profit trend analysis
-* Discount-level profitability comparisons
-* Identification of high-performing and loss-making products
+| KPI | Result |
+|---|---:|
+| Total Sales | $2,297,200.86 |
+| Total Profit | $286,397.02 |
+| Total Quantity Sold | 37,873 |
+| Average Discount | 15.62% |
+| Profit Margin | 12.47% |
+| Total Records | 9,994 |
 
-## Key Findings
+## 6. Key Business Findings
 
-### 1. Product Performance
+### Product Performance
 
-The Canon imageCLASS 2200 Advanced Copier was the leading product highlighted in the analysis, generating approximately **$61,599.82 in sales** and **$25,199.93 in profit**.
+- **Top-performing product:** Canon imageCLASS 2200 Advanced Copier generated $61,599.82 in sales and $25,199.93 in profit.
+- **High sales but no profit:** HON 5400 Series Task Chairs for Big and Tall generated $21,870.58 in sales but recorded $0.00 profit.
+- **Negative-profit products:** Cisco TelePresence System EX90, High Speed Automatic Electric Letter Opener, and BC DocuBind P400 Electric Binding Machine recorded negative profits.
+- **Lowest-performing product by profit:** Cubify CubeX 3D Printer Double Head Print recorded a loss of $8,879.97.
 
-The analysis also identified products generating sales without contributing positively to profitability.
+### Category Performance
 
-### 2. Category Performance
+| Category | Sales | Profit |
+|---|---:|---:|
+| Technology | $836,154.03 | $145,454.95 |
+| Furniture | $741,999.80 | $18,451.27 |
+| Office Supplies | $719,047.03 | $122,490.80 |
 
-Technology was the leading category, generating approximately:
+Technology generated the highest sales and profit. Furniture recorded the second-highest sales but the lowest profit among the three categories.
 
-* **Sales:** $836,154
-* **Profit:** $145,454
+### Sub-Category Performance
 
-Furniture generated substantial sales but comparatively low profit, highlighting the importance of evaluating profitability alongside revenue.
+- **Highest sales:** Phones, with $330,007.05.
+- **Highest profit:** Copiers, with $55,617.82.
+- **Profitability concerns:** Tables, Bookcases, and Supplies recorded negative profits.
 
-### 3. Subcategory Performance
+Tables recorded the largest loss among these sub-categories, at $17,725.48.
 
-* Phones recorded the highest sales at approximately **$330,007**.
-* Copiers generated the highest profit at approximately **$55,618**.
-* Tables, Bookcases and Supplies showed profitability concerns.
+### Regional Performance
 
-### 4. Regional Performance
+- **West:** Highest sales of $725,457.82 and profit of $108,418.45.
+- **East:** Sales of $678,781.24 and profit of $91,522.78.
+- **Central:** Lowest regional profit of $39,706.36.
+- **South:** Sales of $391,721.91 and profit of $46,749.43.
 
-The West region recorded the highest sales and profit in the analysis:
+The West was the strongest-performing region, while Central recorded the weakest profitability.
 
-* **Sales:** Approximately $725,458
-* **Profit:** Approximately $108,418
+### State Performance
 
-The Central region showed the weakest profitability among the regions examined.
+- **California:** Highest sales of approximately $457,688 and profit of approximately $76,381.
+- **New York:** Sales of over $310,000 and profit of approximately $74,039.
+- **Texas:** Recorded a loss of approximately $25,729 despite generating approximately $170,188 in sales.
 
-### 5. State and City Performance
+### City Performance
 
-California led the state-level analysis, generating approximately **$457,688 in sales** and **$76,381 in profit**.
+New York City was the leading city in both sales and profit, generating approximately $256,368 in sales and $62,037 in profit.
 
-Texas recorded approximately $170,188 in sales but a loss of approximately $25,729.
+Los Angeles and Seattle also recorded positive profits, while Philadelphia, Houston, and Chicago recorded negative profits.
 
-New York City was the leading city in both sales and profit.
+### Customer Segment Performance
 
-### 6. Customer Segment Performance
+| Segment | Sales | Profit |
+|---|---:|---:|
+| Consumer | $1,161,401.34 | $134,119.21 |
+| Corporate | $706,146.37 | $91,979.13 |
+| Home Office | $429,653.15 | $60,298.68 |
 
-The Consumer segment contributed the highest sales and profit:
+The Consumer segment contributed the highest sales and profit, while Home Office contributed the least.
 
-* **Sales:** Approximately $1.16 million
-* **Profit:** Approximately $134,119
+### Quarterly Sales and Profit Trends
 
-The Home Office segment contributed the least to both sales and profit.
+- Q4 2017 recorded the highest sales and profit in the period analyzed.
+- Sales and profit showed a gradual upward trend from 2014 to 2017.
+- Stronger performance generally occurred in the fourth quarter.
+- The 2018 data contains only Q1, making it an incomplete year and unsuitable for direct comparison with full-year results.
 
-### 7. Sales Trends
+### Discount Effectiveness
 
-The analysis identified Q4 2017 as the strongest quarter in the period examined.
+- **0% discount:** Highest aggregate sales of $1,087,908.47 and profit of $320,987.60.
+- **20% discount:** Sales of $764,594.37 and profit of $90,337.31.
+- **Loss-making discount levels:** Discount levels above 30% recorded negative aggregate profits.
 
-The sharp decline in the 2018 figures requires further investigation to determine whether it reflects incomplete data or a genuine reduction in sales activity.
+The findings suggest that higher discount levels did not consistently translate into stronger profitability. These are observed relationships in the dataset and do not establish that discounts alone caused the losses.
 
-### 8. Discount Analysis
+### Customer Purchase Frequency
 
-The 0% discount group recorded the highest aggregate sales and profit in the analysis.
+William Brown was the most frequent customer in the analysis, appearing in 37 transactions. Matt Abelman followed with 34 transactions.
 
-The 20% discount group also generated substantial sales and profit. Higher discount groups showed negative aggregate profit in the report.
+## 7. Business Recommendations
 
-These findings highlight the importance of monitoring discounting decisions and their relationship with profitability. They should be interpreted as aggregate comparisons rather than proof that discounting alone caused the profit differences.
+Based on the findings, the following recommendations were identified:
 
-## Business Recommendations
+1. Increase inventory for strong-performing products such as the Canon imageCLASS 2200 Advanced Copier.
+2. Expand investment in profitable categories such as Technology.
+3. Review pricing and supplier costs for products recording low or negative profits.
+4. Introduce discount approval limits and monitor the profitability of discounted sales.
+5. Focus marketing efforts on high-value customer segments.
+6. Strengthen customer retention through loyalty programmes.
+7. Increase inventory ahead of periods of peak seasonal demand.
+8. Use the Executive Dashboard for continuous performance monitoring and decision-making.
 
-Based on the findings, the following actions were recommended:
+## 8. Project Deliverables
 
-* Review inventory planning for consistently strong-performing products.
-* Give greater attention to profitable categories such as Technology.
-* Review pricing, supplier costs and performance for loss-making products.
-* Introduce appropriate discount approval and monitoring processes.
-* Focus marketing efforts on valuable customer segments.
-* Strengthen customer retention initiatives.
-* Plan inventory around periods of stronger demand.
-* Use the executive dashboard for continuous performance monitoring.
+The project repository contains:
 
-## Project Deliverables
+- **Excel Workbook:** The workbook containing the dataset, analysis, PivotTables, and Executive Dashboard.
+- **Dashboard Image:** A visual preview of the Executive Sales Performance Dashboard.
+- **Presentation:** The project presentation containing the analysis, findings, recommendations, and conclusion.
+- **Dataset Information:** Information about the source dataset.
 
-The repository will contain:
+## 9. Executive Dashboard Preview
 
-* Executive Sales Performance Dashboard screenshots
-* Project presentation
-* PDF version of the project report
-* Excel analysis workbook
-* Dataset information and source attribution
+![Executive Sales Performance Dashboard](Dashboard/Executive_Dashboard.png)
 
-## Project Limitations and Further Validation
+## 10. Conclusion
 
-The findings represent patterns in the dataset and should not automatically be interpreted as proof of causation.
+This project demonstrates how sales data can be used to evaluate business performance beyond revenue alone.
 
-The discount analysis is based on aggregate comparisons. Further analysis would be needed to isolate the effect of discounting from other factors.
+By examining product profitability, category performance, geographical contributions, customer segments, quarterly trends, and discount levels, the analysis identifies areas of strong performance and areas requiring management attention.
 
-The 2018 sales decline also requires additional investigation to establish whether the available data covers a complete year.
+The findings highlight the importance of monitoring profitability alongside sales, reviewing discount practices, and using data-driven insights to support business decisions.
 
-## What I Learned
+## 11. Continuous Learning
 
-This project strengthened my understanding of how data preparation, exploratory analysis and business reporting work together to answer practical business questions.
+This project forms part of my ongoing development in data analytics and business intelligence. Through practical projects like this, I continue to strengthen my skills in data preparation, analysis, visualization, and communicating business insights. I remain committed to continuous learning and applying data-driven approaches to real-world business challenges.
 
-It also reinforced the importance of looking beyond revenue to understand profitability, identifying patterns in business performance and communicating findings in a way that can support decision-making.
+## 12. Author
 
-## Author
-
-**Data Analyst | Business Intelligence | Healthcare Analytics | Data Storytelling**
-
-This project is part of my ongoing journey in data analytics, where I develop practical skills by working with datasets and translating information into meaningful insights.
-
-**Thank you for exploring my project!**
+**Christiana Amanosi Christopher**  
+Data Analyst | Business Intelligence | Data Visualization
