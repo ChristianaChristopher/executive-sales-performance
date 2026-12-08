@@ -170,7 +170,7 @@ The project repository contains:
 
 ## 9. Executive Dashboard Preview
 
-![Executive Sales Performance Dashboard](Dashboard/Executive%20Dashboard.png)
+![Executive Sales Performance Dashboard](Dashboard/ExecutiveSales%20Dashboard.png)
 
 ## 10. Conclusion
 
